@@ -1,0 +1,19 @@
+name: ds
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib-base
+  - seaborn
+  - scikit-learn
+  - scipy
+  - jupyterlab
+  - ipykernel
+  - statsmodels
+  - imbalanced-learn
+  - pip
+  - pip:
+      - opencv-python-headless
+      - tqdm
